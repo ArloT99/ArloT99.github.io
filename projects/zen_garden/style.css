@@ -8,6 +8,15 @@
 body{
     background-color:#a9eec2;
 }
+
+.list1{
+  display: flex;   
+  gap: 16px;              
+  margin: 0;              
+  list-style: none;
+  padding: 0;             
+}
+
 .submenu {
     display: none;
 }
