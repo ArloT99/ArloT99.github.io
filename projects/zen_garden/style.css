@@ -76,6 +76,9 @@ body{
 .menu-item a:hover {
     background-color: pink;
 }
+#branding {
+    text-align: center;
+}
 
 
 
