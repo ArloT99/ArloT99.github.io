@@ -7,6 +7,7 @@ This is a website for 8th graders looking at attending Arlington Tech.
 */
 body{
     background-color:lavender;
+    text-align: center;
 }
 
 .submenu {
@@ -88,6 +89,43 @@ body{
     text-align: center;
     padding: 10px;
 }
+#hero h1 {
+    font-size: 2rem;
+    text-align: center;
+    max-width: 100%;
 
+#hero .hero-text p{
+    text-align: center;
+}
+#main {
+    width: 90%;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+    margin-left: 5%;
+    margin-right: 5%;
+    display: grid;
+    justify-items: center;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+        "hero hero"
+        "news events"
+        "quick-links quick-links";
+    grid-gap: 20px;
+}
 
+#main section {
+    width: 100%;
+}
+#hero {
+    grid-area: hero;
+}
+#news {
+    grid-area: news;
+}
+#events {
+    grid-area: events;
+}
+#quick-links {
+    grid-area: quick-links;
+}
 
