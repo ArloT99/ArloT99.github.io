@@ -8,6 +8,7 @@ This is a website for 8th graders looking at attending Arlington Tech.
 body{
     background-color:lavender;
     text-align: center;
+    font-family: "Atkinson Hyperlegible", "Arial", sans-serif;
 }
 
 .submenu {
