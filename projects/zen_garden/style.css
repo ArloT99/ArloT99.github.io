@@ -57,6 +57,25 @@ body{
 .fourth-color {
     background: #705772;
 }
+.menu {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    list-style: none;
+    background-color: purple;
+    padding: 15px;
+}
+
+.menu-item a {
+    background-color: lavender;
+    color: black;
+    padding: 10px;
+    text-decoration: none;
+}
+
+.menu-item a:hover {
+    background-color: pink;
+}
 
 
 
