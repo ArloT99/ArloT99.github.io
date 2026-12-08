@@ -2,7 +2,7 @@
   ITD110 Zen Garden Project
   Your name:
   Your design concept (one sentence):
-
+This is a website for 8th graders looking at attending Arlington Tech.
   All of your CSS goes in this file.
 */
 body{
@@ -41,7 +41,9 @@ body{
 #diclaimer{
     background-color:hotpink;
     font-size:3rem;
+    text-align: center;
 }
+
 .first-color {
     background: #a9eec2;
 }
@@ -78,6 +80,13 @@ body{
 }
 #branding {
     text-align: center;
+}
+
+#disclaimer {
+    background-color: black;
+    color: red;
+    text-align: center;
+    padding: 10px;
 }
 
 
